@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: #fbc0e8;
+    color: #2b172b;
+    font-family: Arial, sans-serif;
+}
+.cartao {
+    width: min(100%, 900px);
+    padding: 32px;
+    border: 1px solid #040506;
+    border-radius: 18px;
+    background: rgb(238, 217, 236);
+    box-shadow: 0 12px 32px #17333a12;
+}
+.login { max-width: 460px; }
+.etiqueta { color: #c21984; font-weight: bold; font-size: 13px; text-transform: uppercase; letter-spacing: .1em; }
+label { display: block; margin: 18px 0 6px; font-weight: bold; }
+input { width: 100%; padding: 12px; border: 1px solid #000000; border-radius: 8px; font: inherit; }
+button, .botao { display: inline-block; margin-top: 20px; padding: 12px 18px; border: 0; border-radius: 8px; background: #c80f81; color: white; font: inherit; font-weight: bold; text-decoration: none; cursor: pointer; }
+.resumo { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 12px; margin: 24px 0; }
+.indicador { background: #f4c7eb; border-radius: 12px; padding: 18px; }
+.indicador strong { display: block; font-size: 28px; margin-top: 8px; }
+.tabela { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ffd5f7; }
+th { background: #c51b76; color: rgb(255, 255, 255); }
+.ok { color: #a60a5b; font-weight: bold; }
+.alerta { color: #b42318; font-weight: bold; }
+#mensagem { color: #0f7631; }
+@media (max-width: 600px) { .cartao { padding: 20px; } body { padding: 12px; } }

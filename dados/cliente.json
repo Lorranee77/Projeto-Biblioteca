@@ -1,0 +1,87 @@
+[
+  {
+    "usuario": "suzysky",
+    "codigo": "123456",
+    "nome": "Suzy_sky",
+    "livro": [
+      {
+        "nome": "Binding 13",
+        "Autor": "Chloe",
+        "data1": "03.09.2026",
+        "data2": "03.10.2026",
+        "quantP": 4,
+        "capa": "./imagens/binding-13.jpg"
+      },
+      {
+        "nome": "A escolha",
+        "Autor": "Adamns nanana",
+        "data1": "03.09.2026",
+        "data2": "03.10.2026",
+        "quantP": 4,
+        "capa": "./imagens/a-escolha.jpg"
+      },
+      {
+        "nome": "A seleção",
+        "Autor": "Chloe",
+        "data1": "03.09.2026",
+        "data2": "03.10.2026",
+        "quantP": 1,
+        "capa": "./imagens/a-selecao.jpg"
+      }
+    ]
+  },
+  {
+    "usuario": "ciliasccp",
+    "codigo": "654321",
+    "nome": "CÊÊÊÊÊÊ",
+    "livro": [
+      {
+        "nome": "Dias Perfeitos",
+        "Autor": "Rhapael Montes",
+        "data1": "03/09/2026",
+        "data2": "03/10/2026",
+        "quantP": 2,
+        "capa": "https://picsum.photos"
+      },
+      {
+        "nome": "Jantar Secreto",
+        "Autor": "Rhapael Montes",
+        "data1": "03/09/2026",
+        "data2": "03/10/2026",
+        "quantP": 1,
+        "capa": "./imagens/jantar-secreto.jpg"
+      }
+    ]
+  },
+  {
+    "usuario": "rocklee",
+    "codigo": "abc123",
+    "nome": "Rock Lee",
+    "livro": [
+      {
+        "nome": "O sherlok Holmes",
+        "Autor": "Sherlok Holmes",
+        "data1": "03/09/2026",
+        "data2": "03/10/2026",
+        "quantP": 1,
+        "capa": "./imagens/sherlock-holmes.jpg"
+      },
+      {
+        "nome": "Jogos Vorazes",
+        "Autor": "Chloe",
+        "data1": "03/09/2026",
+        "data2": "03/10/2026",
+        "quantP": 1,
+        "capa": "./imagens/jogos-vorazes.jpg"
+      },
+      {
+        "nome": "A seleção",
+        "Autor": "Chloe",
+        "data1": "03/09/2026",
+        "data2": "03/10/2026",
+        "quantP": 1,
+        "capa": "./imagens/a-selecao.jpg"
+      }
+    ]
+  }
+]

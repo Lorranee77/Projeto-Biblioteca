@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu boletim</title>
+    <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+
+    <main class="cartao">
+
+        <p class="etiqueta">IFPI · Portal acadêmico · 2026/02</p>
+
+        <h1>Olá, {{NOME}}!</h1>
+
+        <p>Usuário {{USUARIO}}</p>
+
+        <section class="resumo">
+
+            <div class="indicador">
+                Livros
+                <strong>{{LIVROS}}</strong>
+            </div>
+
+            <div class="indicador">
+                Quantidade de Pendências
+                <strong>{{PENDENCIA}}</strong>
+            </div>
+
+            <div class="indicador">
+                Total de pendências
+                <strong>{{TOTAL}}</strong>
+            </div>
+
+        </section>
+
+        <h2>Perfil</h2>
+
+        <div class="tabela">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Livro</th>
+                        <th>Autor</th>
+                        <th>Data do empréstimo</th>
+                        <th>Data de devolução</th>
+                        <th>Pendência</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {{TABELA}}
+                </tbody>
+            </table>
+
+        </div>
+
+        <a class="botao" href="/">Voltar ao login</a>
+
+    </main>
+
+</body>
+</html>
+

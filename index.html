@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal do usuário</title>
+    <link rel="stylesheet" href="/estilo.css">
+</head>
+
+<body>
+
+    <main class="cartao login">
+
+        <p class="etiqueta">IFPI · Portal acadêmico</p>
+
+        <h1>Acesso do usuário</h1>
+
+        <p>Consulte seu perfil.</p>
+
+        <form action="/login" method="POST">
+
+            <label for="usuario">Usuário</label>
+
+            <input
+                id="usuario"
+                name="usuario"
+                type="text"
+                required
+            >
+
+            <label for="codigo">Código</label>
+
+            <input
+                id="codigo"
+                name="codigo"
+                type="password"
+                required
+            >
+
+            <button type="submit">
+                Acessar perfil
+            </button>
+
+        </form>
+
+        <p id="mensagem" role="status"></p>
+
+    </main>
+
+</body>
+</html>
